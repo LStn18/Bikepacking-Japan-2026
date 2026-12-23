@@ -1,8 +1,12 @@
 <!DOCTYPE html>
 <meta charset="utf-8">
 <title>My Bikepacking Trip through Japan in 2026</title>
-<style>body { margin: 0; }</style>
-<iframe id="map" style="display:block;width:100%;height:100vh;height:100dvh;border:0"></iframe>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+  #map { position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+</style>
+<iframe id="map"></iframe>
 <script>
 const api = "https://api.github.com/repos/lstn18/Bikepacking-Japan-2026/GPX";
 const embed = new URL("https://gpx.studio/de/embed?options=%7B%22files%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Fgpxstudio%2Fgpx.studio%2Fmain%2Fgpx-rs%2Fdata%2Fsimple.gpx%22%5D%2C%22theme%22%3A%22light%22%7D");
